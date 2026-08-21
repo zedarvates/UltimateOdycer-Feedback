@@ -45,6 +45,7 @@ The local Ultimate Odycer collector reads this repository in read-only mode to f
 ## Links
 
 - [Ultimate Odycer website](https://ultimateodycer.com)
+- [Discord](https://discord.gg/Mdcdjb6bU)
 - [JSON template registry](https://github.com/zedarvates/ultod-json-template-registry)
 
 ## License
