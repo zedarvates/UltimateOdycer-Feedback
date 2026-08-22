@@ -6,7 +6,7 @@
 
 **Ultimate Odycer Open Ecosystem** - Local-first, server-authoritative, production-ready game foundations.
 
-[Visit ultimateodycer.com](https://ultimateodycer.com) · [Star this repository](https://github.com/zedarvates/ultimate-odycer-feedback/stargazers)
+[Visit ultimateodycer.com](https://ultimateodycer.com) · [YouTube](https://www.youtube.com/@ProUltimateServeur) · [Star this repository](https://github.com/zedarvates/ultimate-odycer-feedback/stargazers)
 
 </div>
 
@@ -46,6 +46,7 @@ The local Ultimate Odycer collector reads this repository in read-only mode to f
 
 - [Ultimate Odycer website](https://ultimateodycer.com)
 - [Discord](https://discord.gg/Mdcdjb6bU)
+- [YouTube](https://www.youtube.com/@ProUltimateServeur)
 - [JSON template registry](https://github.com/zedarvates/ultod-json-template-registry)
 
 ## License
